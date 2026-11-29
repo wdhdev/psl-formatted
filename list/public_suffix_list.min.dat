@@ -1,5 +1,5 @@
-// VERSION: 2026-11-26_18-39-01_UTC
-// COMMIT: 88b076a1fb2ae58cd2a6959d570f075e04d21867
+// VERSION: 2026-11-28_17-46-47_UTC
+// COMMIT: 5138c39538e3a32be452e7b3cb0fe68d2ce3e40a
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -6988,11 +6988,13 @@ aem.reviews
 adobeio-static.net
 adobeioruntime.net
 africa.com
+agental.site
 *.auiusercontent.com
 agilevibes.app
 beep.pl
 aiven.app
 *.aivencloud.com
+aiwebinfra.app
 akadns.net
 akamai.net
 akamai-staging.net
@@ -8849,6 +8851,7 @@ pvf.cc
 kz.ci
 xyz.ci
 freemyip.com
+freshasite.com
 *.frusky.de
 wien.funkfeuer.at
 xwx.me
@@ -9305,6 +9308,7 @@ koobin.events
 webthings.io
 krellian.net
 co.de
+lambforge.app
 shiptoday.app
 shiptoday.build
 laravel.cloud
@@ -9797,6 +9801,7 @@ static.observableusercontent.com
 omgs.page
 omg.lol
 cloudycluster.net
+eureka.zone
 omniwe.site
 123webseite.at
 123website.be
@@ -9985,6 +9990,8 @@ rocky.page
 rub.de
 ruhr-uni-bochum.de
 io.noc.ruhr-uni-bochum.de
+runable.site
+runable.tech
 биз.рус
 ком.рус
 крым.рус
@@ -10322,6 +10329,7 @@ telebit.app
 telebit.io
 *.telebit.xyz
 teleport.sh
+tnas.online
 terramind.io
 *.firenet.ch
 *.svc.firenet.ch
