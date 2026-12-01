@@ -1,5 +1,5 @@
-// VERSION: 2026-11-28_17-46-47_UTC
-// COMMIT: 5138c39538e3a32be452e7b3cb0fe68d2ce3e40a
+// VERSION: 2026-11-30_18-44-25_UTC
+// COMMIT: 38e0f384d199f2c98b7417f699adfbe1df144e49
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -7976,6 +7976,7 @@ myasustor.com
 cdn.prod.atlassian-dev.net
 space.fast
 view.fast
+deed.page
 myfritz.link
 myfritz.net
 *.awdev.ca
@@ -8232,6 +8233,7 @@ dyn.home-webserver.de
 myhome-server.de
 ddnss.org
 debian.net
+deepdynamic.space
 definima.io
 definima.net
 deno.dev
@@ -10342,6 +10344,7 @@ reservd.disrec.thingdust.io
 cust.prod.thingdust.io
 cust.testing.thingdust.io
 reservd.testing.thingdust.io
+threadedstack.dev
 tickets.io
 t3.storage.dev
 t3.storageapi.dev
