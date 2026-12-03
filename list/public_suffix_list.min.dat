@@ -1,5 +1,5 @@
-// VERSION: 2026-12-01_11-48-35_UTC
-// COMMIT: 5859c65f0bb9644f1e1c885281644491d08fd776
+// VERSION: 2026-12-02_10-00-59_UTC
+// COMMIT: bbe3e322e3f50c1dac7c7c9cff740fe2a319467f
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -6967,6 +6967,7 @@ zakopane.pl
 cc.ua
 inf.ua
 ltd.ua
+1sol.pk
 611.to
 a2hosted.com
 cpserver.com
@@ -7949,6 +7950,7 @@ int.apple
 *.us-west-1.r.cloud.int.apple
 *.us-west-2.r.cloud.int.apple
 *.us-west-3.r.cloud.int.apple
+applippli.site
 appspacehosted.com
 appspaceusercontent.com
 appudo.net
@@ -8303,6 +8305,8 @@ shop.th
 co.scot
 me.scot
 org.scot
+draftbit.dev
+draftbit.page
 drayddns.com
 shoparena.pl
 dreamhosters.com
@@ -8310,6 +8314,7 @@ durumis.com
 duckdns.org
 dy.fi
 tunk.org
+dyn.ninja
 dyndns.biz
 for-better.biz
 for-more.biz
@@ -8638,6 +8643,7 @@ at.emf.camp
 rt.ht
 elementor.cloud
 elementor.cool
+elf.site
 emergent.cloud
 preview.emergentagent.com
 emergent.host
@@ -9090,6 +9096,7 @@ ravendb.cloud
 ravendb.community
 development.run
 ravendb.run
+hidns.cc
 hidns.co
 hidns.vip
 homesklep.pl
@@ -10284,7 +10291,7 @@ vps-host.net
 atl.jelastic.vps-host.net
 njs.jelastic.vps-host.net
 ric.jelastic.vps-host.net
-strw.app
+*.strw.app
 streak-link.com
 streaklinks.com
 streakusercontent.com
@@ -10399,6 +10406,7 @@ ltd.hk
 hk.org
 it.com
 umso.co
+lifedb.host
 uncld.dev
 unison-services.cloud
 virtual-user.de
@@ -10427,6 +10435,7 @@ now.sh
 2038.io
 vibekit.page
 v-info.info
+visordeploy.com
 vistablog.ir
 deus-canvas.com
 vivenushop.com
@@ -10502,6 +10511,7 @@ cistron.nl
 demon.nl
 xs4all.space
 xtooldevice.com
+*.xver.run
 yandexcloud.net
 storage.yandexcloud.net
 website.yandexcloud.net
@@ -10528,4 +10538,5 @@ zite.so
 zone.id
 nett.to
 zabc.net
+zzo.kr
 // ===END PRIVATE DOMAINS===
