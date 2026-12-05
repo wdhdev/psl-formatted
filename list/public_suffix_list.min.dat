@@ -1,5 +1,5 @@
-// VERSION: 2026-12-02_10-00-59_UTC
-// COMMIT: bbe3e322e3f50c1dac7c7c9cff740fe2a319467f
+// VERSION: 2026-12-04_14-00-15_UTC
+// COMMIT: ac5bc7fb4ad642a1911190bed1d4d059e7db1ed0
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -8004,6 +8004,7 @@ bearly.sh
 *.beget.app
 *.begetcdn.cloud
 pages.gay
+bigscoots-staging.com
 bnr.la
 bitbucket.io
 ship.place
@@ -8272,6 +8273,7 @@ mybox.page
 dfirma.pl
 dkonto.pl
 you2.pl
+digicompute.dev
 ondigitalocean.app
 *.digitaloceanspaces.com
 qzz.io
@@ -8847,7 +8849,9 @@ flypod.page
 e2b.app
 framer.ai
 framer.app
+frmr.app
 framercanvas.com
+framersandbox.com
 framer.media
 framer.photos
 framer.website
@@ -8867,7 +8871,6 @@ freemyip.com
 freshasite.com
 *.frusky.de
 wien.funkfeuer.at
-xwx.me
 fusebase.site
 daemon.asia
 dix.asia
@@ -9085,7 +9088,7 @@ helioho.st
 heliohost.us
 hepforge.org
 onhercules.app
-hercules-app.com
+*.hercules.cloud
 hercules-dev.com
 here.now
 herokuapp.com
@@ -9304,6 +9307,7 @@ website.k2.cloud
 kaas.gg
 khplay.nl
 kapsi.fi
+kgdrop.com
 kdns.fr
 ezproxy.kuleuven.be
 kuleuven.cloud
@@ -10217,6 +10221,7 @@ vp4.me
 streamlit.app
 streamlitapp.com
 try-snowplow.com
+mysoftr.app
 softr.app
 mafelo.net
 sol.site
@@ -10389,6 +10394,7 @@ clan.rip
 lima-city.rocks
 webspace.rocks
 lima.zone
+xwx.me
 *.transurl.be
 *.transurl.eu
 site.transip.me
@@ -10516,6 +10522,9 @@ yandexcloud.net
 storage.yandexcloud.net
 website.yandexcloud.net
 sourcecraft.site
+html2site.com
+c-om.kr
+c-om.us
 official.academy
 yolasite.com
 loc.cc
