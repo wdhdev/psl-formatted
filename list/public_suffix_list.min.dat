@@ -1,5 +1,5 @@
-// VERSION: 2026-12-04_14-00-15_UTC
-// COMMIT: ac5bc7fb4ad642a1911190bed1d4d059e7db1ed0
+// VERSION: 2026-12-05_15-43-10_UTC
+// COMMIT: e371ced15b1b762f8665f8c7e966cf57f8eb9819
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -8846,6 +8846,7 @@ flutterflow.app
 sprites.app
 fly.dev
 flypod.page
+foundable.app
 e2b.app
 framer.ai
 framer.app
@@ -9351,6 +9352,7 @@ co.financial
 co.network
 co.place
 co.technology
+*.litng.ai
 linkyard-cloud.ch
 linkyard.cloud
 linkyhost.page
@@ -9608,6 +9610,7 @@ x.mythic-beasts.com
 yali.mythic-beasts.com
 cust.retrosnub.co.uk
 ui.nabu.casa
+nanou.page
 kr.object.fin-ncloudstorage.com
 s3-website.kr.object.fin-ncloudstorage.com
 kr.object.private.fin-ncloudstorage.com
@@ -9905,6 +9908,7 @@ us.platform.sh
 *.tst.site
 playcode.site
 pley.games
+cans.page
 onporter.run
 co.bn
 postman-echo.com
@@ -10203,6 +10207,7 @@ applinzi.com
 sinaapp.com
 vipsinaapp.com
 siteleaf.net
+skyscribe.site
 sliplane.app
 small-web.org
 aeroport.fr
@@ -10304,6 +10309,7 @@ soc.srcf.net
 user.srcf.net
 utwente.io
 temp-dns.com
+suddn.page
 supabase.co
 realtime.supabase.co
 storage.supabase.co
@@ -10431,6 +10437,7 @@ us.org
 v.ua
 val.run
 web.val.run
+preview.vekrunapp.com
 vercel.app
 v0.build
 vercel.dev
@@ -10468,6 +10475,10 @@ cpanel.site
 wpsquared.site
 *.wadl.top
 remotewd.com
+editor-canvas.weweb.app
+editor-canvas-dev.weweb.app
+production.weweb.app
+staging.weweb.app
 box.ca
 pages.wiardweb.com
 toolforge.org
