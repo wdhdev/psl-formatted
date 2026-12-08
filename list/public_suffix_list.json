@@ -1,6 +1,6 @@
 {
-    "VERSION": "2026-12-05_15-43-10_UTC",
-    "COMMIT": "e371ced15b1b762f8665f8c7e966cf57f8eb9819",
+    "VERSION": "2026-12-07_07-21-30_UTC",
+    "COMMIT": "e789400157b985a12e1f7478d3ed85211b8a3349",
     "ICANN": [
         "ac",
         "com.ac",
@@ -8285,8 +8285,11 @@
         "discordsez.com",
         "jozi.biz",
         "ccwu.cc",
+        "bot.cd",
         "cc.cd",
+        "l.cd",
         "us.ci",
+        "bbroot.com",
         "de5.net",
         "dnshome.at",
         "resolve.bar",
@@ -9870,6 +9873,7 @@
         "*.oraclegovcloudapps.uk",
         "tech.orange",
         "can.re",
+        "var.re",
         "authgear-staging.com",
         "authgearapps.com",
         "outsystemscloud.com",
