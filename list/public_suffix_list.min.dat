@@ -1,5 +1,5 @@
-// VERSION: 2026-12-07_07-21-30_UTC
-// COMMIT: e789400157b985a12e1f7478d3ed85211b8a3349
+// VERSION: 2026-12-08_20-45-04_UTC
+// COMMIT: 46320cb23b6d1c992705ca025e47ff1ec3e2e3a5
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -6989,7 +6989,9 @@ hlx.page
 aem.reviews
 adobeio-static.net
 adobeioruntime.net
+getadri.app
 africa.com
+agent37.app
 agental.site
 *.auiusercontent.com
 agilevibes.app
@@ -7926,6 +7928,7 @@ app.amba.host
 cdn.amba.host
 fn.amba.host
 go.amba.host
+onamp.dev
 opentunnel.xyz
 antagonist.cloud
 claude.app
@@ -8169,6 +8172,7 @@ codepen.app
 codepen.dev
 csb.app
 preview.csb.app
+codigate.app
 co.nl
 co.no
 *.devinapps.com
@@ -8203,6 +8207,7 @@ knx-server.net
 static-access.net
 craft.me
 realm.cz
+ctfd.io
 crbts.app
 cfolks.pl
 cyon.link
@@ -8854,10 +8859,13 @@ e2b.app
 framer.ai
 framer.app
 frmr.app
+frmr.build
 framercanvas.com
 framersandbox.com
+frmr.link
 framer.media
 framer.photos
+frmr.run
 framer.website
 framer.wiki
 *.0e.vc
@@ -9159,6 +9167,7 @@ in-vpn.org
 oninferno.net
 info.cx
 infusion-ai.cloud
+int.yt
 ac.leg.br
 al.leg.br
 am.leg.br
@@ -9331,6 +9340,7 @@ webthings.io
 krellian.net
 co.de
 lambforge.app
+lancert.dev
 shiptoday.app
 shiptoday.build
 laravel.cloud
@@ -9579,6 +9589,8 @@ same-preview.com
 csx.cc
 miren.app
 miren.systems
+apps.mistral.run
+cloud.mistral.run
 mydbserver.com
 webspaceconfig.de
 mittwald.info
@@ -10194,6 +10206,7 @@ vicp.fun
 yicp.fun
 zicp.fun
 sheezy.games
+shipo.dev
 shipstatic.com
 myshopblocks.com
 myshopify.com
@@ -10478,6 +10491,7 @@ plesk.page
 cpanel.site
 wpsquared.site
 *.wadl.top
+wwxx.uk
 remotewd.com
 editor-canvas.weweb.app
 editor-canvas-dev.weweb.app
@@ -10562,5 +10576,6 @@ zite.so
 zone.id
 nett.to
 zabc.net
+zz.ac
 zzo.kr
 // ===END PRIVATE DOMAINS===
