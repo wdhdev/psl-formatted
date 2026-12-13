@@ -1,5 +1,5 @@
-// VERSION: 2026-12-08_20-45-04_UTC
-// COMMIT: 46320cb23b6d1c992705ca025e47ff1ec3e2e3a5
+// VERSION: 2026-12-12_07-57-27_UTC
+// COMMIT: a4b91ffd4d06a87fe8044e33c551c58ebec5613f
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -7988,6 +7988,7 @@ myfritz.link
 myfritz.net
 *.awdev.ca
 *.advisor.ws
+frame.awenusercontent.com
 ecommerce-shop.pl
 b-data.io
 balena-devices.com
@@ -8185,9 +8186,13 @@ ctfcloud.net
 prod.enter.pro
 convex.app
 convex.cloud
+ap-southeast-2.convex.cloud
+ca-central-1.convex.cloud
 eu-west-1.convex.cloud
 us-east-1.convex.cloud
 convex.site
+ap-southeast-2.convex.site
+ca-central-1.convex.site
 eu-west-1.convex.site
 us-east-1.convex.site
 ac.ru
@@ -8207,6 +8212,7 @@ knx-server.net
 static-access.net
 craft.me
 realm.cz
+hosting.agentlab.run
 ctfd.io
 crbts.app
 cfolks.pl
@@ -8883,6 +8889,7 @@ freemyip.com
 freshasite.com
 *.frusky.de
 wien.funkfeuer.at
+thefusebase.app
 fusebase.site
 daemon.asia
 dix.asia
@@ -9102,6 +9109,8 @@ hepforge.org
 onhercules.app
 *.hercules.cloud
 hercules-dev.com
+is.here.io
+here-apps.io
 here.now
 herokuapp.com
 *.compute.herokuapp.com
@@ -9341,6 +9350,11 @@ krellian.net
 co.de
 lambforge.app
 lancert.dev
+smithbox.dev
+apac.smithbox.dev
+aws.smithbox.dev
+azure.smithbox.dev
+eu.smithbox.dev
 shiptoday.app
 shiptoday.build
 laravel.cloud
@@ -9436,6 +9450,7 @@ barsy.support
 barsy.uk
 barsy.co.uk
 barsyonline.co.uk
+lumi.ing
 *.lutrausercontent.com
 luyani.app
 luyani.net
@@ -9609,6 +9624,7 @@ bmoattachments.org
 net.ru
 org.ru
 pp.ru
+mydoo.page
 my.be
 mythex.app
 hostedpi.com
@@ -9667,6 +9683,7 @@ jp.jp5.object.private.ncpstorage.com
 kr.object.private.ncpstorage.com
 needle.run
 co.site
+neolo.app
 cloud.nospamproxy.com
 o365.cloud.nospamproxy.com
 netlib.re
@@ -10119,6 +10136,7 @@ sakura.tv
 *.wd.crm.dev
 *.we.crm.dev
 *.wf.crm.dev
+*.sbox.sh
 sandcats.io
 sanity.run
 sanity.studio
@@ -10257,6 +10275,7 @@ my.at
 my.de
 *.nxa.eu
 nx.gw
+on.spaceapp.dev
 *.apps.grok.bot
 *.pages.grok.bot
 *.cursorusercontent.com
@@ -10448,6 +10467,7 @@ sch.wf
 org.yt
 rs.ba
 bielsko.pl
+unrent.page
 urown.cloud
 dnsupdate.info
 us.org
@@ -10463,6 +10483,9 @@ tmp.now
 vercel.run
 now.sh
 2038.io
+vesence.app
+eu.vesence.app
+us.vesence.app
 vibekit.page
 v-info.info
 visordeploy.com
@@ -10522,6 +10545,7 @@ editorx.io
 wixstudio.io
 wix.run
 messwithdns.com
+wolkie.dev
 woltlab-demo.com
 myforum.community
 community-pro.de
@@ -10556,6 +10580,7 @@ c-om.kr
 c-om.us
 official.academy
 yolasite.com
+usercontent.me
 loc.cc
 ynh.fr
 nohost.me
