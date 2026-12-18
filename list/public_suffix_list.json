@@ -1,6 +1,6 @@
 {
-    "VERSION": "2026-12-16_07-47-58_UTC",
-    "COMMIT": "19e7f321a5e762802c0604e4f0051acbebd04cbe",
+    "VERSION": "2026-12-17_07-21-38_UTC",
+    "COMMIT": "d55ac0cfb7319178f9a0fa26a12a5d259a553226",
     "ICANN": [
         "ac",
         "com.ac",
@@ -10499,7 +10499,6 @@
         "voati.host",
         "voorloper.cloud",
         "*.vultrobjects.com",
-        "wafflecell.com",
         "wal.app",
         "wasmer.app",
         "sm.run",
