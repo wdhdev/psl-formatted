@@ -1,5 +1,5 @@
-// VERSION: 2026-12-22_15-21-24_UTC
-// COMMIT: fe28800c4579a7f3e65de62170b99e847a0c4f8e
+// VERSION: 2026-12-23_14-22-00_UTC
+// COMMIT: fb7b2f6c14cfb03225337305b59adbc9a0fadc1e
 // ===BEGIN ICANN DOMAINS===
 ac
 com.ac
@@ -8218,6 +8218,7 @@ static-access.net
 merka.space
 craft.me
 realm.cz
+hosting.agentlab.page
 hosting.agentlab.run
 ctfd.io
 crbts.app
@@ -9501,6 +9502,7 @@ mcpre.ru
 mediatech.by
 mediatech.dev
 hra.health
+appmedo.com
 medusajs.app
 medusajs.site
 meetsurge.page
@@ -9972,6 +9974,7 @@ us.platform.sh
 playcode.site
 pley.games
 plurabase.app
+poehali.ws
 cans.page
 onporter.run
 co.bn
@@ -9981,6 +9984,7 @@ mock.pstmn.io
 httpbin.org
 *.prairielearn-user-content.com
 prequalifyme.today
+previewship.net
 xen.prgmr.com
 ec.cc
 eu.cc
@@ -10048,6 +10052,7 @@ readthedocs.io
 rwx.run
 rhcloud.com
 instances.spawn.cc
+apps.redo.cloud
 *.clusters.rdpa.co
 *.srvrless.rdpa.co
 reliantlabs.dev
